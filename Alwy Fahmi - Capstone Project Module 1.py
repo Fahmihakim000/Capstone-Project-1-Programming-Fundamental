@@ -444,11 +444,11 @@ Masukkan angka menu: """))
         except ValueError:
             print("Masukan harus berupa angka!")
             continue
-        if menu == "1":
+        if menu == 1:
             data_delete("id")
-        elif menu == "2":
+        elif menu == 2:
             data_delete("semua")
-        elif menu == "3":
+        elif menu == 3:
             if konfirmasi("Kembali ke Menu Utama? (ya/tidak): "):
                 break
         else:
