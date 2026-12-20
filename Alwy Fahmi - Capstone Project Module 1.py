@@ -10,7 +10,7 @@ data_pasien = [
     ["MR002", "Rudi Guna", "10-11-1991", 0, "04-07-2021", "Diabetes"],
     ["MR003", "Dinda Ayu", "22-08-1997", 0, "01-01-2026", "Asma"],
     ["MR004", "Putra Andi", "15-05-2001", 0, "03-03-2025", "Demam"],
-    ["MR005", "Farhan Imam", "22-08-1997", 0, "-", "Belum konsultasi dokter"]
+    ["MR005", "Farhan Imam", "22-08-1997", 0, "-", "Belum ada diagnosis"]
 ]
 
 from datetime import datetime
@@ -291,7 +291,7 @@ def menu_create():
     patient_id = id_baru()
     umur = hitung_umur(tanggal_lahir)
     tanggal_konsul = "-"
-    diagnosis = "Belum konsultasi dokter"
+    diagnosis = "Belum ada diagnosis"
 
     print(f"""\nKONFIRMASI DATA PASIEN
 ID Pasien       : {patient_id}
